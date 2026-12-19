@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "scenes": [
+  {
+   "id": "cove",
+   "name": "Sea cove"
+  },
+  {
+   "id": "waterfall",
+   "name": "Waterfall"
+  },
+  {
+   "id": "lake",
+   "name": "Mountain lake"
+  },
+  {
+   "id": "treehouse",
+   "name": "Treehouse"
+  },
+  {
+   "id": "farm",
+   "name": "Windmill farm"
+  },
+  {
+   "id": "arranmore",
+   "name": "Arranmore lighthouse"
+  },
+  {
+   "id": "errigal",
+   "name": "Errigal bog"
+  },
+  {
+   "id": "slieve",
+   "name": "Slieve League"
+  },
+  {
+   "id": "cottage",
+   "name": "Thatched cottage"
+  },
+  {
+   "id": "causeway",
+   "name": "Giant's Causeway"
+  },
+  {
+   "id": "glendalough",
+   "name": "Glendalough"
+  },
+  {
+   "id": "burren",
+   "name": "Burren dolmen"
+  },
+  {
+   "id": "galway",
+   "name": "Galway harbour"
+  },
+  {
+   "id": "village",
+   "name": "Village street"
+  },
+  {
+   "id": "pitch",
+   "name": "Island GAA pitch"
+  },
+  {
+   "id": "hedges",
+   "name": "Dark Hedges"
+  },
+  {
+   "id": "newgrange",
+   "name": "Newgrange"
+  },
+  {
+   "id": "skellig",
+   "name": "Skellig Michael"
+  },
+  {
+   "id": "hapenny",
+   "name": "Ha'penny Bridge, Dublin"
+  },
+  {
+   "id": "cashel",
+   "name": "Rock of Cashel"
+  },
+  {
+   "id": "killarney",
+   "name": "Killarney"
+  },
+  {
+   "id": "kylemore",
+   "name": "Kylemore Abbey"
+  },
+  {
+   "id": "dingle",
+   "name": "Dingle and the Blaskets"
+  },
+  {
+   "id": "ropebridge",
+   "name": "Carrick-a-Rede"
+  },
+  {
+   "id": "clewbay",
+   "name": "Clew Bay and Croagh Patrick"
+  },
+  {
+   "id": "benbulben",
+   "name": "Benbulben"
+  },
+  {
+   "id": "belfast",
+   "name": "Belfast shipyard"
+  },
+  {
+   "id": "canal",
+   "name": "Shannon canal lock"
+  },
+  {
+   "id": "fairy",
+   "name": "Fairy fort"
+  },
+  {
+   "id": "malin",
+   "name": "Malin Head"
+  },
+  {
+   "id": "grianan",
+   "name": "Grianán of Aileach"
+  },
+  {
+   "id": "harbour",
+   "name": "Burtonport harbour"
+  },
+  {
+   "id": "glenveagh",
+   "name": "Glenveagh Castle"
+  },
+  {
+   "id": "keem",
+   "name": "Keem Bay"
+  },
+  {
+   "id": "railway",
+   "name": "Fintown railway"
+  }
+ ]
+}

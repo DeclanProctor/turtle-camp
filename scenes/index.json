@@ -1,5 +1,49 @@
 {
- "v": 1,
+ "v": 2,
+ "far": [
+  "arranmore",
+  "errigal",
+  "slieve",
+  "cottage",
+  "causeway",
+  "glendalough",
+  "burren",
+  "galway",
+  "village",
+  "pitch",
+  "hedges",
+  "newgrange",
+  "skellig",
+  "hapenny",
+  "cashel",
+  "killarney",
+  "kylemore",
+  "dingle",
+  "ropebridge",
+  "clewbay",
+  "benbulben",
+  "belfast",
+  "canal",
+  "fairy",
+  "malin",
+  "grianan",
+  "harbour",
+  "glenveagh",
+  "keem",
+  "railway",
+  "moraine",
+  "seawall",
+  "peggys",
+  "niagara",
+  "quebec",
+  "prairie",
+  "toronto",
+  "rainforest",
+  "yukon",
+  "iceberg",
+  "hockey",
+  "badlands"
+ ],
  "scenes": [
   {
    "id": "cove",
@@ -140,6 +184,54 @@
   {
    "id": "railway",
    "name": "Fintown railway"
+  },
+  {
+   "id": "moraine",
+   "name": "Moraine Lake, Banff"
+  },
+  {
+   "id": "seawall",
+   "name": "Stanley Park seawall, Vancouver"
+  },
+  {
+   "id": "peggys",
+   "name": "Peggy's Cove, Nova Scotia"
+  },
+  {
+   "id": "niagara",
+   "name": "Niagara Falls, Ontario"
+  },
+  {
+   "id": "quebec",
+   "name": "Old Québec"
+  },
+  {
+   "id": "prairie",
+   "name": "Prairie grain elevators"
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto Islands"
+  },
+  {
+   "id": "rainforest",
+   "name": "Great Bear Rainforest, BC"
+  },
+  {
+   "id": "yukon",
+   "name": "Yukon cabin"
+  },
+  {
+   "id": "iceberg",
+   "name": "Iceberg Alley, Newfoundland"
+  },
+  {
+   "id": "hockey",
+   "name": "Pond hockey"
+  },
+  {
+   "id": "badlands",
+   "name": "Alberta badlands"
   }
  ]
 }
